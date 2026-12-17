@@ -1,0 +1,16 @@
+# Dependencies and build artifacts
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Runtime CSV backups and atomic write temp files
+data/backups/
+*.tmp
+
+# Unrelated local UML models
+Octane_Flow_Analytics/
+
+# Logs and OS files
+npm-debug.log*
+.DS_Store
+Thumbs.db
